@@ -1,0 +1,23 @@
+**Pofyland**
+- [[Home]]
+- [[Installation]]
+- [[First Launch]]
+- [[Phone Setup]]
+- [[Using Pofyland]]
+- [[Troubleshooting]]
+- [[FAQ]]
+- [[Privacy and Security]]
+- [[Updating and Uninstalling]]
+- [[Changelog]]
+
+**Türkçe**
+- [[Ana Sayfa|Ana-Sayfa]]
+- [[Kurulum]]
+- [[İlk Açılış|Ilk-Acilis]]
+- [[Telefon Kurulumu|Telefon-Kurulumu]]
+- [[Kullanım|Kullanim]]
+- [[Sorun Giderme|Sorun-Giderme]]
+- [[SSS]]
+- [[Gizlilik ve Güvenlik|Gizlilik-ve-Guvenlik]]
+- [[Güncelleme ve Kaldırma|Guncelleme-ve-Kaldirma]]
+- [[Sürüm Notları|Surum-Notlari]]

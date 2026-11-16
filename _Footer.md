@@ -1,0 +1,1 @@
+[Install](https://github.com/konuksev/Pofyland#install-one-command) · [Releases](https://github.com/konuksev/Pofyland/releases) · [Issues](https://github.com/konuksev/Pofyland/issues) · [Discussions](https://github.com/konuksev/Pofyland/discussions) · [Telegram](https://t.me/+nYWyvW484xxmYjBk)
