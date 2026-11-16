@@ -6,8 +6,6 @@ to the glass, the finished ones settle on the bottom. You answer from your Mac o
 
 ![Pofyland on a Mac](https://raw.githubusercontent.com/konuksev/Pofyland/main/docs/pofyland-mac-en.png)
 
-**Türkçe:** [[Ana Sayfa|Ana-Sayfa]]
-
 ## Start here
 
 | | |
