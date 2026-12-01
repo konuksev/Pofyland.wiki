@@ -2,6 +2,14 @@
 
 All versions: [Releases](https://github.com/konuksev/Pofyland/releases).
 
+## 1.1.0 · 1 Dec 2026
+- **The sea rests when idle.** After 60 seconds without input the sea, its SVG animations and decorations stop and redraw once a second (about 1% CPU instead of about one core), so the fan stays quiet on older Intel Macs. Mouse, keyboard, or a Pofy that starts waiting or changes state wakes it.
+- Big chat on the phone: history, a sea map, a drawer that follows your finger.
+- Slash commands sent from Pofyland now run in the session; an undeliverable message stays on its card with the reason.
+- Island notes with "Next" / "Continue" actions; new work goes to the Pofy that already knows the topic.
+- Antigravity 2.36+ usage limits are read again; Mac memory next to plan limits.
+- Plugin 2.15.222.
+
 ## 1.0.4 · 16 Nov 2026
 - **One-click update.** When a new version is out the menu button becomes "Update (1.0.x)": the dmg downloads, the app swaps itself and reopens. Log: `~/Library/Logs/pofy-update.log`.
 - **The Claude plugin keeps up with the app.** On every launch the plugin copy in `~/.claude/pofyland` is compared with the one inside the app and refreshed when the version differs.
