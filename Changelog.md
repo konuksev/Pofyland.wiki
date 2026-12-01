@@ -2,6 +2,12 @@
 
 All versions: [Releases](https://github.com/konuksev/Pofyland/releases).
 
+## 1.1.1 · 1 Dec 2026
+- **No more Terminal windows piling up.** A new Pofy runs in a hidden Terminal window that opens in the background and does not steal focus; opening its terminal from Pofyland shows it, and it closes itself when the session ends.
+- **Switch desktops in full screen.** Full-screen Pofyland stays on its own desktop (Space), so swiping takes you to your other desktops.
+- Terminal windows are matched by their fixed id, so the wrong window is never picked or closed.
+- Plugin 2.15.223: the island card shows the release status.
+
 ## 1.1.0 · 1 Dec 2026
 - **The sea rests when idle.** After 60 seconds without input the sea, its SVG animations and decorations stop and redraw once a second (about 1% CPU instead of about one core), so the fan stays quiet on older Intel Macs. Mouse, keyboard, or a Pofy that starts waiting or changes state wakes it.
 - Big chat on the phone: history, a sea map, a drawer that follows your finger.
