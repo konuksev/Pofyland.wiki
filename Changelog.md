@@ -2,6 +2,12 @@
 
 All versions: [Releases](https://github.com/konuksev/Pofyland/releases).
 
+## 1.1.2 · 4 Dec 2026
+- Permission answers no longer get stuck in a hidden Terminal window: if the session does not pick up Pofyland's answer within 2 seconds, it is typed into the session's terminal (only for the same prompt).
+- Big chat: topics, 3-second undo, tablet and share-sheet support; simpler island card.
+- Phone keyboard closes again; verified leftover work no longer shows as open on island notes.
+- Plugin 2.15.228.
+
 ## 1.1.1 · 1 Dec 2026
 - **No more Terminal windows piling up.** A new Pofy runs in a hidden Terminal window that opens in the background and does not steal focus; opening its terminal from Pofyland shows it, and it closes itself when the session ends.
 - **Switch desktops in full screen.** Full-screen Pofyland stays on its own desktop (Space), so swiping takes you to your other desktops.
