@@ -2,6 +2,13 @@
 
 All versions: [Releases](https://github.com/konuksev/Pofyland/releases).
 
+## 1.1.3 · 10 Dec 2026
+- Phone chat: tap areas stay on their buttons (tapping ☰ or ⚓ in Big chat no longer closes it); model and mode chips fit or get their own row; the Pofy card sits above the keyboard.
+- Sea labels never overlap: the oldest waiting Pofy's balloon stays readable, other balloons shorten or fade, pills and chips move aside.
+- Landmarks (Lighthouse, Library, Astrolabe, Pier, Connection Station, GitHub fountain) grow with real data; drag or fling islands; previous Pofys on the island.
+- Thinner top bar with a Dynamic Island; PR merge / refresh and new-PR notifications; Codex / Antigravity chat box fixes.
+- Less disk writing (state files written only when they change); idle server connections close. Plugin 2.15.271.
+
 ## 1.1.2 · 4 Dec 2026
 - Permission answers no longer get stuck in a hidden Terminal window: if the session does not pick up Pofyland's answer within 2 seconds, it is typed into the session's terminal (only for the same prompt).
 - Big chat: topics, 3-second undo, tablet and share-sheet support; simpler island card.
